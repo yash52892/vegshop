@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+</head>
+<body>
+
+    <h2>Veg Shop</h2>
+
+    <form onsubmit="handleFormSubmit(event)">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Price:</label>
+        <input type="number" name="price" required>
+        <br><br>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity" required>
+        <br><br>
+
+        <button type="submit">ADD TO SHOP</button>
+    </form>
+
+    <h3>Total:</h3>
+
+    <ul></ul>
+
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <!-- Your JavaScript -->
+    <script type="module" src="vegShop.js"></script>
+
+</body>
+</html>
